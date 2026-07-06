@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position</title>
+</head>
+    <style>
+        .spacer{
+            height: 300vh;
+        }
+        .container{
+            height: 300px;
+            width: 300px;
+            background-color: aqua;
+            margin: 80px;
+        }
+        .box{
+            height: 100px;
+            width: 100px;
+            
+        }
+        .red{
+            background-color: red;
+            position: relative;
+            left: 100px;
+            top: 100px;
+        }
+        .green{
+            background-color: green;
+            position: absolute;
+            left: 88px;
+            top :80px;
+        }
+        .blue{
+            background-color: blue;
+            position: fixed;
+            left: 500px;
+        }
+        .purple{
+            background-color: purple;
+            position: sticky;
+            top: 100px;
+        }
+    </style>
+<body>
+    <div class="container">
+        <div class="box red"></div>
+        <div class="box green"></div>
+        <div class="box blue"></div>
+         <div class="box purple"></div>
+    </div>
+    <div class="spacer"></div>
+</body>
+
+</html>

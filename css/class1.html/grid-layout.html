@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid-layout</title>
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: 5fr 10fr 15fr;
+            grid-gap: 10px;
+            grid-auto-rows: minmax(400px, auto);
+        }
+
+        .items {
+            background-color: rgb(9, 231, 231);
+            border: 3px solid green;        
+            border-radius: 3px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="items">Box 1</div>
+        <div class="items">Box 2</div>
+        <div class="items">Box 3</div>
+        <div class="items">Box 4</div>
+        <div class="items">Box 5</div>
+        <div class="items">Box 6</div>
+    </div>
+</body>
+
+</html>
